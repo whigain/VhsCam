@@ -3,6 +3,8 @@
 Android-App: VHS-Kamera → Composite/S-Video → USB-C Capture-Converter (UVC) → Handy.
 Zeigt das Bild live und nimmt es als MP4 (H.264 + AAC) auf.
 
+iOS-Variante (SwiftUI + AVFoundation, iOS 17+ mit USB-C) liegt unter [`ios/`](ios/).
+
 ## Plan / Architektur
 - **UVC-Zugriff:** [jiangdongguo/AndroidUSBCamera](https://github.com/jiangdongguo/AndroidUSBCamera) `libausbc:3.2.7` via JitPack
   (libuvc/libusb, prebuilt). Camera2 geht nicht, weil die meisten Handys (auch das CMF Phone 1) keine externen Kameras über Camera2 freigeben.
